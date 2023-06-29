@@ -12,7 +12,7 @@
     "babel-preset-react": "*"
   },
   "scripts": {
-    "build": "webpack",
+    "build": "node init && webpack",
     "watch": "webpack -w"
   }
 }
